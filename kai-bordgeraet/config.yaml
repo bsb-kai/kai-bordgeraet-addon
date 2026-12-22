@@ -2,7 +2,7 @@ name: KAI-Bordgerät
 version: "0.1.156-1"
 slug: kai_bordgeraet
 description: Bordwächter aus KAI (Sensoren, Licht über DALI, GPS, Smartmeter) – Übergang für Schiffe mit Home Assistant
-url: https://github.com/surfer2005/kai-bordgeraet-addon
+url: https://github.com/bsb-kai/kai-bordgeraet-addon
 arch:
   - aarch64
   - amd64
